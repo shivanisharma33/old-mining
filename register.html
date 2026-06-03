@@ -1,0 +1,1848 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register Your Account</title>
+    <!-- Favicon -->
+  <link rel="icon" type="image/png" href="/image/Ceos cover/Ceos cover/mD new logo 4 (3) (1).png">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #fff;
+      color: #222;
+    }
+     .first-header {
+  height: 50px;
+  overflow: hidden;
+  background: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+/* Wrapper for sliding lines */
+.news-slider {
+  position: relative;
+  width: 100%;
+  height: 50px;
+}
+
+/* Each line setup */
+.news-slider p {
+  position: absolute;
+  width: 100%;
+  top: 30%;
+  left: 0;
+  margin: 0;
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+  text-align: center;
+  opacity: 0;
+  transform: translateY(100%);
+  animation: slideUp 12s ease-in-out infinite;
+}
+
+/* Each line delay for sequence */
+.news-slider p:nth-child(1) { animation-delay: 0s; }
+.news-slider p:nth-child(2) { animation-delay: 4s; }
+.news-slider p:nth-child(3) { animation-delay: 8s; }
+
+/* Animation: bottom → center → top */
+@keyframes slideUp {
+  0%   { opacity: 0; transform: translateY(100%); }   /* below */
+  10%  { opacity: 1; transform: translateY(0); }      /* center */
+  25%  { opacity: 1; transform: translateY(0); }      /* stay center */
+  35%  { opacity: 0; transform: translateY(-100%); }  /* slide up */
+  100% { opacity: 0; transform: translateY(100%); }   /* reset below */
+}
+
+.first-header:hover p {
+  text-decoration: underline;
+}
+
+ .main-header {
+      margin-bottom: 10px;
+      background-color: #fff;
+      /* padding: 5px; */
+      border-bottom: 1px solid #ddd;
+    }
+
+    .header-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .logo-social {
+      
+    padding-top: 6px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+      padding-left: 12px;
+    }
+
+    .logo {
+      height: 100px;
+ 
+  
+      
+    }
+   
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+      
+    }
+
+    .nav-links a {
+
+      text-decoration: none;
+      color: #000;
+   
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: #8d6d2a;
+    }
+
+    .header-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding-right: 16px;
+}
+
+  
+.login-btn,
+.subscribe-btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 100px;      /* same width */
+  padding: 8px 16px;     /* same padding */
+  border: none;
+  border-radius: 15px;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+  color: black;
+  text-align: center;
+  box-sizing: border-box;
+}
+.fa-solid {
+    font-weight: 900;
+    color: #ae8a4c}
+
+    .login-btn {
+      background-color:#ae8a4c;
+    }
+
+    .subscribe-btn {
+     background-color: #ae8a4c;
+    }
+    .new{
+      display: flex;
+    }
+
+   
+ .search-bar-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding-top: 5px;
+}
+.search-bar-container-lasts{
+  padding-top: 50px;
+}
+
+.search-bar-bg {
+  background-color: #292929;
+  height: 24px;
+  /* border-radius: 20px; */
+  
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.scrolling-track {
+  display: flex;
+  width: max-content;
+  animation: scroll-loop 50s linear infinite;
+      padding-top: 3px;
+      gap: 24px;
+}
+
+.scrolling-content {
+  display: flex;
+  white-space: nowrap;
+  color: white;
+  gap: 24px;
+  font-size: 12px;
+}
+
+.up {
+  color: #22ed00;
+}
+.down {
+  color: #ff0000;
+}
+
+@keyframes scroll-loop {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+
+.search-box {
+      position: relative;
+      width: 140px;
+    
+      
+    }
+
+    .search-box input {
+      width: 90%;
+      height: 25px;
+      padding: 5px 15px;
+      padding-right: 35px;
+      border: 1px solid #ccc;
+      border-radius: 20px;
+      outline: none;
+      font-size: 14px;
+    }
+
+    .search-icon {
+      position: absolute;
+      right: 20px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: none;
+      border: none;
+      color: #555;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .search-box-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* search aur hamburger ke beech gap */
+}
+
+.search-box {
+  flex: 1; /* search box full width le le, hamburger ke sath */
+}
+
+.hamburger2 {
+  font-size: 24px;
+  cursor: pointer;
+  background: none;
+  border: none;
+  display: block; /* laptop/mobile dono pe visible */
+  padding-right:20px ;
+    color: #ae8a4c; /* golden color */
+}
+.hamburger-menu {
+  display: none;
+  position: absolute;
+  top: 164px;
+  left: 0;
+  width: 100%;
+  background: #fff;
+  border-top: 1px solid #ccc;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 30px 50px;
+  z-index: 999;
+  transition: all 0.3s ease;
+}
+
+/* When active */
+.hamburger-menu.show {
+  display: block;
+}
+#dropdownMenu {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(200px, 1fr)); /* 3 neat columns */
+  gap: 20px;
+  padding: 15px;
+  min-width: 600px;  /* keeps dropdown wide and aligned */
+}
+
+/* Tabs */
+/* Tabs + content wrapper ek row me */
+.hamburger-menu .menu-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+/* Tabs left me column wise */
+.hamburger-menu .menu-tabs {
+  display: flex;
+  flex-direction: column; /* tabs ek ke niche ek */
+  min-width: 200px; /* thoda fix width rakho */
+  border-right: 1px solid #ddd;
+  padding-right: 20px;
+}
+
+/* Tab items */
+.hamburger-menu .menu-tabs p {
+  margin: 8px 0;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.hamburger-menu .menu-tabs p.active {
+  color: #ae8a4c;
+}
+
+/* Content right side me */
+.hamburger-menu .menu-content {
+  flex: 1;
+  display: none;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px 40px;
+}
+
+.hamburger-menu .menu-content.active {
+  display: grid;
+}
+.menu-content a{
+  text-decoration: none;
+  color: #000;
+}
+
+@media (max-width: 768px) {
+  .hamburger2 {
+    display: none; /* phone screen pe hide ho jayega */
+  }
+ 
+}
+
+
+
+
+
+
+    /* Animated text */
+    .animated-text-container {
+       position: absolute;
+    left: 15px;
+    top: 45%;
+    transform: translateY(-50%);
+    pointer-events: none;
+    color: #999;
+    font-size: 12px;
+    overflow: hidden;
+    height: 20px;
+}
+    
+
+    .animated-text-container span {
+      display: block;
+      animation: slideText 3s ease-in-out infinite;
+    }
+
+    @keyframes slideText {
+      0% {
+        transform: translateY(100%);
+        opacity: 0;
+      }
+      10% {
+        transform: translateY(0);
+        opacity: 1;
+      }
+      40% {
+        transform: translateY(0);
+        opacity: 1;
+      }
+      50% {
+        transform: translateY(-100%);
+        opacity: 0;
+      }
+      100% {
+        transform: translateY(-100%);
+        opacity: 0;
+      }
+    }
+
+    /* Hide animated text when user types */
+    .search-box input:focus + .animated-text-container,
+    .search-box input:not(:placeholder-shown) + .animated-text-container {
+      display: none;
+    }
+ 
+
+    .social-icons {
+      
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding-left: 16px;
+    
+      
+    }
+
+    .social-icons i {
+     background-color: black;
+      
+     
+      color: #ae8a4c;
+      font-size: 18px;
+      cursor: pointer;
+    }
+
+    .hamburger {
+      display: none;
+      background: none;
+      border: none;
+      font-size: 24px;
+      cursor: pointer;
+      color: #ae8a4c;
+    }
+
+    @media (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+
+  /* Search-bar always visible */
+  .search-bar-container {
+    display: flex !important; /* hamesha visible rahe */
+    width: 100%;
+    flex-direction: row;
+    align-items: center;
+    margin-top: 10px;
+  }
+  .social-icons{
+    display: none;
+  }
+  
+
+  /* Nav links & buttons toggle only */
+  .nav-links,
+  .header-buttons {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: 10px;
+  }
+  /* On hamburger click, show nav-links + header-buttons + search + social-icons */
+   .mobile-active .nav-links,
+  .mobile-active .header-buttons,
+  .mobile-active .search-bar-container,
+  .mobile-active .social-icons {
+    display: flex;
+    gap: 10px;
+  }
+
+  .mobile-active .search-bar-bg,
+.mobile-active .scrolling-track,
+.mobile-active .social-icons {
+  display: none !important;
+}
+
+  .nav-links a {
+    padding: 8px 0;
+  }
+
+  .search-box {
+    width: 100%;
+    margin-top: 0;
+  }
+
+  .search-box {
+   display: none;
+  }
+
+  .search-bar-bg {
+    width: 100%;
+  }
+}
+/* main-header */
+/* === Header / Dropdown Toggle === */
+    .topbar {
+      background: #1f1f1f;
+      color: #fff;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: relative;
+    }
+
+    .topbar h1 {
+      font-size: 20px;
+      font-weight: normal;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+    }
+
+    .topbar h1 i {
+      font-size: 12px;
+      transition: transform 0.3s ease;
+    }
+
+    .topbar h1.rotate i {
+      transform: rotate(180deg);
+    }
+
+    .dropdown-links {
+      display: none;
+      /* background: #1f1f1f; */
+      padding: 10px 30px;
+      flex-wrap: wrap;
+      gap: 15px;
+      font-size: 14px;
+      border-top: 1px solid #333;
+    }
+
+    .dropdown-links a {
+      color:black;
+      text-decoration: none;
+      margin-right: 15px;
+      transition: 0.3s;
+    }
+
+    .dropdown-links a:hover,
+    .dropdown-links a.active {
+      color:#ae8a4c;
+      border-bottom: 2px solid #ae8a4c;
+      padding-bottom: 3px;
+    }
+
+    .dropdown-links.show {
+      display: flex;
+    }
+/* Overlay Menu (mobile) */
+    .menu-overlay {
+      position: fixed;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: #fff;
+      transition: left 0.3s ease;
+      z-index: 999;
+      overflow-y: auto;
+    }
+
+    .menu-overlay.open {
+      left: 0;
+    }
+
+    .menu-overlay .close-btn {
+      text-align: right;
+      padding: 16px;
+      font-size: 24px;
+      cursor: pointer;
+    }
+
+    .menu-overlay ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+.menu-overlay .submenu {
+  display: none;
+  list-style: none;
+  padding-left: 15px;
+  margin-top: 5px;
+}
+.menu-overlay .submenu li {
+  margin-bottom: 5px;
+}
+
+.menu-overlay {
+  overflow-y: auto; /* page scroll enable */
+}
+    .menu-overlay ul li {
+      border-bottom: 1px solid #eee;
+    }
+
+    .menu-overlay ul li a,
+    .menu-overlay ul li button {
+      display: block;
+      width: 100%;
+      padding: 16px;
+      text-decoration: none;
+      color: #333;
+      background: none;
+      border: none;
+      text-align: left;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .menu-overlay ul li button .fa-chevron-down {
+      float: right;
+    }
+
+    .submenu {
+      display: none;
+      background: #f9f9f9;
+    }
+
+    .submenu li a {
+      padding-left: 32px;
+      font-size: 14px;
+    }
+
+    /* Desktop Tabs Menu */
+    .desktop-tabs {
+      display: none;
+      position: absolute;
+      top: 60px;
+      left: 0;
+      width: 100%;
+      background: #fff;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      z-index: 999;
+    }
+
+    .desktop-tabs .tab-content {
+      display: none;
+      padding: 16px;
+    }
+
+    .desktop-tabs .tab-content.active {
+      display: block;
+    }
+
+    .desktop-tabs .tab-btns {
+      display: flex;
+      gap: 16px;
+      border-bottom: 1px solid #eee;
+      padding: 0 16px;
+    }
+
+    .desktop-tabs .tab-btns .tab-btn {
+      cursor: pointer;
+      padding: 10px 0;
+      font-weight: bold;
+      color: #333;
+    }
+
+    .desktop-tabs .tab-btns .tab-btn.active {
+      border-bottom: 2px solid #ae8a4c;
+      color: #ae8a4c;
+    }
+    /* Dropdown rotation */
+#newsToggle i {
+  transition: transform 0.3s ease;
+}
+
+#newsToggle.rotate i {
+  transform: rotate(180deg);
+}
+
+/* Dropdown items */
+.dropdown-links {
+  display: none;
+  flex-direction: column;
+  padding-left: 20px;
+  gap: 10px;
+}
+
+.dropdown-links.show {
+  display: flex;
+}
+
+/* Navigation item with dropdown wrapper */
+.nav-item-with-dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+/* Desktop dropdown positioning */
+@media (min-width: 900px) {
+  .nav-item-with-dropdown .dropdown-links {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    min-width: 200px;
+    z-index: 1000;
+    padding: 15px;
+  }
+
+  .nav-item-with-dropdown .dropdown-links.show {
+    /* display: flex;
+    flex-direction: column; */
+    display: none;
+  }
+
+  .nav-item-with-dropdown .dropdown-links a {
+    padding: 8px 12px;
+    color: #333;
+    text-decoration: none;
+    border-radius: 3px;
+    transition: background-color 0.2s;
+  }
+
+  .nav-item-with-dropdown .dropdown-links a:hover {
+    background-color: #f5f5f5;
+    color: #ae8a4c;
+  }
+}
+
+    
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hamburger {
+        display: block;
+      }
+      .nav-links,
+      .header-buttons {
+        display: none;
+      }
+      #dropdownMenu {
+ display: flex;
+ flex-direction: column;
+
+ 
+    }
+     .header-top {
+    display: flex;
+    justify-content: space-between; /* logo left, hamburger right */
+    align-items: center;
+    width: 100%;
+    gap: 27%;
+  }
+  #dropdownMenu1{
+  display: flex;
+  flex-direction: column;
+}
+   
+
+  .logo {
+    height: 70px; 
+  }
+
+  .hamburger {
+    display: block;
+    font-size: 24px;
+    background: none;
+    border: none;
+    color: #ae8a4c;
+    padding-right: 11px;
+  }
+
+  /* nav links column में */
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    background: #fff;
+    padding: 10px 15px;
+    border-top: 1px solid #ddd;
+  }
+
+  .nav-links a {
+    padding: 12px 0;
+    width: 100%;
+    /* border-bottom: 1px solid #eee; */
+    color: #000;
+  }
+
+  .nav-links a:last-child {
+    border-bottom: none;
+  }
+
+
+  .mobile-active .nav-links {
+    display: flex;
+  }
+
+ 
+  .header-buttons {
+    display: none;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    padding: 10px 15px;
+  }
+
+  .mobile-active .header-buttons {
+    display: flex;
+  }
+
+  /* Search aur ticker remove in mobile */
+  /* .search-bar-container {
+    display: none !important;
+  } */
+
+  /* dropdown links accordion style */
+  .dropdown-links {
+    display: none;
+    flex-direction: column;
+    padding-left: 15px;
+    width: 100%;
+  }
+
+  .dropdown-links.show {
+    display: flex;
+  }
+
+  .dropdown-links a {
+    padding: 8px 0;
+    border: none;
+    font-size: 14px;
+  }
+  }
+    /* Hide News Section dropdown on desktop */
+/* Desktop: make it appear non-interactive and ensure dropdown hidden by default */
+@media (min-width: 900px) {
+  #newsToggle {
+    cursor: pointer;        /* not pointer */
+    pointer-events: auto;   /* keep link focusable if you want; we block behavior in JS */
+  }
+  #newsToggle i {
+  transition: transform 0.3s ease;
+  display: none;
+}
+  .nav-links a i.fas.fa-chevron-down {
+    display: none;
+  }
+    .desktop-link { display: inline-block; }
+  .mobile-toggle { display: none; }
+
+
+  /* ensure dropdown panel is not shown on desktop even if .show gets added */
+
+}
+
+/* Mobile: hide main link, show mobile toggle */
+@media (max-width: 991px) {
+  .desktop-link { display: none; }
+  .mobile-toggle { display: block; }
+}
+
+
+
+    .register-section {
+      max-width: 1100px;
+      margin: 60px auto;
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 40px;
+    }
+
+    h2 {
+      width: 100%;
+      font-size: 26px;
+      font-weight:normal;
+      margin-bottom: 10px;
+      color: #111;
+      text-align: left;
+    }
+
+    /* Left box */
+    .subscription-box {
+      flex: 1 1 600px;
+      background: #fff;
+      border-radius: 10px;
+      border-top: 4px solid #b58a43;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      padding: 35px 40px;
+      transition: 0.3s;
+    }
+
+    .subscription-box:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.12);
+    }
+
+    .subscription-box h3 {
+      color: #b58a43;
+      font-size: 20px;
+      font-weight:normal;
+      margin-bottom: 25px;
+      text-align: center;
+    }
+
+    .subscription-box form {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    /* 🟡 Input half-color effect */
+    .subscription-box input,
+    .subscription-box select {
+      padding: 12px 14px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+      outline: none;
+      background: linear-gradient(to right, rgba(181,138,67,0.15) 50%, #fff 50%);
+      background-size: 200% 100%;
+      background-position: left bottom;
+      transition: all 0.4s ease;
+    }
+
+    /* Focused input animation */
+    .subscription-box input:focus,
+    .subscription-box select:focus {
+      border-color: #b58a43;
+      background-position: right bottom;
+      box-shadow: 0 0 6px rgba(181,138,67,0.4);
+    }
+
+    .subscription-box button {
+      background: #000;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      padding: 12px 14px;
+      font-size: 15px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .subscription-box button:hover {
+      background: #b58a43;
+    }
+
+    .note {
+      text-align: center;
+      font-size: 12px;
+      color: #555;
+      margin-top: 10px;
+      line-height: 1.4;
+    }
+
+    /* Right box */
+    .plan-box {
+      flex: 1 1 350px;
+      background: #fff;
+      border-radius: 10px;
+      border-top: 4px solid #b58a43;
+      padding: 30px 25px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .plan-box:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.12);
+    }
+
+    .plan-box h3 {
+      color: #b58a43;
+      font-size: 20px;
+      font-weight:normal;
+      margin-bottom: 10px;
+    }
+
+    .plan-box ul {
+      list-style: disc;
+      text-align: left;
+      padding-left: 25px;
+      margin: 15px 0;
+      font-size: 14px;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .plan-box button {
+      margin-top: 20px;
+      background: #000;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      padding: 12px 28px;
+      font-size: 15px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .plan-box button:hover {
+      background: #b58a43;
+    }
+
+    /* Bottom navigation */
+    .bottom-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding-left: 150px;
+    }
+
+    .bottom-buttons button {
+      background: #000;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      padding: 12px 30px;
+      font-size: 15px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .bottom-buttons button:hover {
+      background: #b58a43;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .bottom-buttons{
+        padding-left:0;
+      }
+      .register-section {
+        flex-direction: column;
+        align-items: center;
+      }
+      .subscription-box, .plan-box {
+        width: 100%;
+        max-width: 550px;
+      }
+    }
+  </style>
+</head>
+<body>
+   <header class="main-header">
+    <div class="first-header">
+  <div class="news-slider">
+    <p>THE MINING INVESTMENT EVENT</p>
+     <p>SAVE THE DATE - JUNE 2-4-2026</p>
+    <p>Centre des congrès de Québec | June 2-4-2026</p>
+  </div>
+</div>
+  <div class="header-top">
+    <div class="logo-social">
+      <a href="/index.html"><img src="./image/mining-discovery-logo-1.png" alt="Mining Discovery Logo" class="logo" /></a>
+    </div>
+    <button class="hamburger" onclick="toggleMenu()">
+      <i class="fas fa-bars"></i>
+    </button>
+
+    <div class="nav-links" id="navMenu">
+     <a href="/index.html"> <i class="fa-solid fa-house-chimney"></i></a>
+       <!-- News Section -->
+       <div class="nav-item-with-dropdown news-hover">
+  <a href="/newss.html" class="desktop-link" data-target="news">News <i class="fas fa-chevron-down"></i> </a>
+
+  <a href="#" class="mobile-toggle" onclick="toggleDropdownMobile('newsDropdown')">
+    News <i class="fas fa-chevron-down"></i>
+  </a>
+
+  <div class="dropdown-links" id="newsDropdown">
+    <div id="dropdownMenu1" class="dropdown-menu-container">
+      <a href="/latest-news.html">Latest News</a>
+      <a href="/industry-news.html">Industry News</a>
+      <a href="/global-updates.html">Global Updates</a>
+    </div>
+  </div>
+</div>
+
+        <a href="/page/evening-chatter">Evening Chatter</a>
+           <!-- Magazine Section -->
+      <div class="nav-item-with-dropdown">
+        <a href="/magazine" class="desktop-link" data-target="magazine" onmouseenter="showDesktopDropdown('magazineDropdown')" onmouseleave="hideDesktopDropdown('magazineDropdown')">
+          Magazine <i class="fas fa-chevron-down"></i>
+        </a>
+        <a href="#" class="mobile-toggle" onclick="toggleDropdownMobile('magazineDropdown')">
+          Magazine <i class="fas fa-chevron-down"></i>
+        </a>
+
+        <div class="dropdown-links" id="magazineDropdown" onmouseenter="showDesktopDropdown('magazineDropdown')" onmouseleave="hideDesktopDropdown('magazineDropdown')">
+           <a href="/magazine">Magazine</a>
+          <a href="/page/ceo-profiles">CEO Profile</a>
+          <a href="/page/company-profile">Company Profile</a>
+          <a href="/page/digital-edition">Digital Edition</a>
+          <a href="/page/newsletter">Newsletter</a>
+        </div>
+      </div>
+    
+    
+
+   
+    
+      <!-- Service Section -->
+      <div class="nav-item-with-dropdown">
+        <a href="/service.html" class="desktop-link" data-target="about" onmouseenter="showDesktopDropdown('serviceDropdown')" onmouseleave="hideDesktopDropdown('serviceDropdown')">
+          Service <i class="fas fa-chevron-down"></i>
+        </a>
+        <a href="#" class="mobile-toggle" onclick="toggleDropdownMobile('serviceDropdown')">
+          Service <i class="fas fa-chevron-down"></i>
+        </a>
+
+        <div class="dropdown-links" id="serviceDropdown" onmouseenter="showDesktopDropdown('serviceDropdown')" onmouseleave="hideDesktopDropdown('serviceDropdown')">
+          <a href="/service.html">Investor Campaign</a>
+          <a href="/page/news-syndication">News Syndication</a>
+          <a href="/page/digital-branding">Digital Branding</a>
+          <a href="/page/press-office">Press Office</a>
+          <a href="/page/conference-media-coverage">Conference</a>
+        </div>
+      </div>
+       <a href="/page/about-us">About Us</a>
+     <a href="/page/contact-us">Contact Us</a>
+    </div>
+<div class="new">
+    <div class="header-buttons" id="headerButtons">
+   
+    <!-- call all pages -->
+        <button class="login-btn" id="loginBtn" >Login</button>
+
+        <!-- User Profile -->
+        <div id="userProfile" style="display:none;"></div>
+        <!-- call all pages -->
+    </div>
+       <div class="search-box-wrapper">
+      <!-- <div class="search-box">
+        <input type="text" id="searchInput" placeholder=" " />
+        <button class="search-icon" onclick="searchNews()"><i class="fas fa-search"></i></button>
+      </div> -->
+
+      <button class="hamburger2" onclick="toggleMenu2()">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </div>
+</div>
+  
+
+  <div class="search-bar-container" id="searchContainer">
+    <!-- <div class="social-icons">
+      <a href="https://www.linkedin.com/"><img src="./image/Group.png"></a>
+      <a href="https://www.instagram.com/miningdiscovery"><img src="./image/Group (4).png"></a>
+      <a href="https://x.com/MiningDiscovery"><img src="./image/Group (1).png"></a>
+      <a href="https://www.youtube.com/@miningdiscovery"><img src="./image/Group (2).png"></a>
+      <a href="https://www.facebook.com/"><img src="./image/Group (3).png"></a>
+    </div> -->
+
+    <div class="search-bar-bg">
+      <div class="scrolling-track" id="newsTicker"></div>
+    </div>
+
+    <!-- <div class="search-box-wrapper">
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder=" " />
+        <button class="search-icon" onclick="searchNews()"><i class="fas fa-search"></i></button>
+      </div>
+
+      <button class="hamburger2" onclick="toggleMenu2()">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div> -->
+
+    <div id="hamburgerMenu" class="hamburger-menu">
+      <div class="menu-row">
+        <div class="menu-tabs">
+          <p class="tab-btn active" data-target="news">NEWS</p>
+          <p class="tab-btn" data-target="about">SERVICE</p>
+          <p class="tab-btn" data-target="magazine">MAGAZINE</p>
+        </div>
+        <div class="menu-content active" id="news">
+          <p><a href="/newss.html" id="dropdownMenu"></a></p>
+        </div>
+        <div class="menu-content" id="about">
+          <p><a href="/service.html">Investor Campaign</a></p>
+          <p><a href="/page/news-syndication">News Syndication</a></p>
+          <p><a href="/page/digital-branding">Digital Branding</a></p>
+          <p><a href="/page/press-office">Press Office</a></p>
+          <p><a href="https://youtube.com/@miningdiscovery?si=t0TMA3H1QN-Jgu0j" target="_blank" rel="noopener noreferrer">
+ You tube
+</a></p>
+          <p><a href="/page/conference-media-coverage">Conference Media Coverage</a></p>
+          <p><a href="/page/newsletter-email-blasts">Newsletter & Email Blast</a></p>
+        </div>
+        <div class="menu-content" id="magazine">
+           <a href="/magazine">Magazine</a>
+          <p><a href="/page/ceo-profiles">CEO Profile</a></p>
+          <p><a href="/page/newsletter">Newsletter</a></p>
+          <p><a href="/page/company-profile">Company Profile</a></p>
+          <p><a href="/page/digital-edition">Digital Edition</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+
+
+  <!-- Desktop Tabs -->
+  <div class="desktop-tabs" id="desktopTabs">
+    <div class="tab-btns">
+      <div class="tab-btn active" onclick="switchTab('newsTab')">News </div>
+      <div class="tab-btn" onclick="switchTab('servicesTab')">Services</div>
+      <div class="tab-btn" onclick="switchTab('magazineTab')">Magazine</div>
+    </div>
+  <!-- Collapsible News Section below header -->
+<div id="newsSectionPage" class="collapsible-section">
+  <div class="news-section-content">
+    <a href="#">Latest News</a><br>
+    <a href="#">Precious Metals</a><br>
+    <a href="#">Evening Chatter</a><br>
+    <a href="#">Research Reports</a><br>
+    <a href="#">Gold News</a><br>
+    <a href="#">Corporate News</a><br>
+    <a href="#">Announcement</a><br>
+    <a href="#">Sponsored Post</a><br>
+  </div>
+</div>
+
+    <div class="tab-content" id="servicesTab">
+      <a href="/service.html">Investor Campaign</a><br>
+      <a href="/page/news-syndication">News Syndication</a><br>
+      <a href="/page/digital-branding">Digital Branding</a><br>
+    </div>
+    <div class="tab-content" id="magazineTab">
+       <a href="/magazine">Magazine</a>
+      <a href="/page/ceo-profiles">CEO Profile</a><br>
+      <a href="/page/newsletter">Newsletter</a><br>
+      <a href="/page/company-profile">Company Profile</a><br>
+    </div>
+  </div>
+
+  <!-- Mobile Overlay Menu -->
+  <div class="menu-overlay" id="menuOverlay">
+    <div class="close-btn" onclick="closeMenu()">
+      <i class="fas fa-times"></i>
+    </div>
+    <ul>
+      <li>
+        <button onclick="toggleSubmenu('newsSub')">
+          NEWS  <i class="fas fa-chevron-down"></i>
+        </button>
+        <ul class="submenu" id="newsSub">
+          <li><a href="#">Latest News</a></li>
+          <li><a href="#">Precious Metals</a></li>
+          <li><a href="#">Evening Chatter</a></li>
+          <li><a href="#">Research Reports</a></li>
+          <li><a href="#">Gold News</a></li>
+          <li><a href="#">Corporate News</a></li>
+          <li><a href="#">Announcement</a></li>
+          <li><a href="#">Sponsored Post</a></li>
+        </ul>
+      </li>
+      <li><a href="/service.html">Services</a></li>
+      <li><a href="/magazine">Magazine</a></li>
+      <li><a href="/contant.html">Contact Us</a></li>
+      <li><a href="/page/about-us">About Us</a></li>
+    </ul>
+  </div>
+
+ <section class="register-section">
+  <h2>Registered Your Account</h2>
+
+  <div class="subscription-box">
+    <h3>Complete Your Subscription</h3>
+    <form id="subscriptionForm">
+      <input type="text" placeholder="First Name*" required />
+      <input type="text" placeholder="Last Name*" required />
+      <input type="email" placeholder="Email Address*" required />
+      <input type="password" placeholder="Password*" required />
+      <input type="password" placeholder="Confirm Password*" required />
+      <input type="text" placeholder="Phone*" required />
+      <input type="text" placeholder="Job Title (optional)" />
+      <input type="text" placeholder="Company Name (optional)" />
+    <select id="country" name="country" required>
+  <option value="">Select Country</option>
+  <option value="Afghanistan">Afghanistan</option>
+  <option value="Albania">Albania</option>
+  <option value="Algeria">Algeria</option>
+  <option value="Andorra">Andorra</option>
+  <option value="Angola">Angola</option>
+  <option value="Antigua and Barbuda">Antigua and Barbuda</option>
+  <option value="Argentina">Argentina</option>
+  <option value="Armenia">Armenia</option>
+  <option value="Australia">Australia</option>
+  <option value="Austria">Austria</option>
+  <option value="Azerbaijan">Azerbaijan</option>
+  <option value="Bahamas">Bahamas</option>
+  <option value="Bahrain">Bahrain</option>
+  <option value="Bangladesh">Bangladesh</option>
+  <option value="Barbados">Barbados</option>
+  <option value="Belarus">Belarus</option>
+  <option value="Belgium">Belgium</option>
+  <option value="Belize">Belize</option>
+  <option value="Benin">Benin</option>
+  <option value="Bhutan">Bhutan</option>
+  <option value="Bolivia">Bolivia</option>
+  <option value="Bosnia and Herzegovina">Bosnia and Herzegovina</option>
+  <option value="Botswana">Botswana</option>
+  <option value="Brazil">Brazil</option>
+  <option value="Brunei">Brunei</option>
+  <option value="Bulgaria">Bulgaria</option>
+  <option value="Burkina Faso">Burkina Faso</option>
+  <option value="Burundi">Burundi</option>
+  <option value="Cabo Verde">Cabo Verde</option>
+  <option value="Cambodia">Cambodia</option>
+  <option value="Cameroon">Cameroon</option>
+  <option value="Canada">Canada</option>
+  <option value="Central African Republic">Central African Republic</option>
+  <option value="Chad">Chad</option>
+  <option value="Chile">Chile</option>
+  <option value="China">China</option>
+  <option value="Colombia">Colombia</option>
+  <option value="Comoros">Comoros</option>
+  <option value="Congo, Democratic Republic of the">Congo, Democratic Republic of the</option>
+  <option value="Congo, Republic of the">Congo, Republic of the</option>
+  <option value="Costa Rica">Costa Rica</option>
+  <option value="Croatia">Croatia</option>
+  <option value="Cuba">Cuba</option>
+  <option value="Cyprus">Cyprus</option>
+  <option value="Czech Republic">Czech Republic</option>
+  <option value="Denmark">Denmark</option>
+  <option value="Djibouti">Djibouti</option>
+  <option value="Dominica">Dominica</option>
+  <option value="Dominican Republic">Dominican Republic</option>
+  <option value="Ecuador">Ecuador</option>
+  <option value="Egypt">Egypt</option>
+  <option value="El Salvador">El Salvador</option>
+  <option value="Equatorial Guinea">Equatorial Guinea</option>
+  <option value="Eritrea">Eritrea</option>
+  <option value="Estonia">Estonia</option>
+  <option value="Eswatini">Eswatini</option>
+  <option value="Ethiopia">Ethiopia</option>
+  <option value="Fiji">Fiji</option>
+  <option value="Finland">Finland</option>
+  <option value="France">France</option>
+  <option value="Gabon">Gabon</option>
+  <option value="Gambia">Gambia</option>
+  <option value="Georgia">Georgia</option>
+  <option value="Germany">Germany</option>
+  <option value="Ghana">Ghana</option>
+  <option value="Greece">Greece</option>
+  <option value="Grenada">Grenada</option>
+  <option value="Guatemala">Guatemala</option>
+  <option value="Guinea">Guinea</option>
+  <option value="Guinea-Bissau">Guinea-Bissau</option>
+  <option value="Guyana">Guyana</option>
+  <option value="Haiti">Haiti</option>
+  <option value="Honduras">Honduras</option>
+  <option value="Hungary">Hungary</option>
+  <option value="Iceland">Iceland</option>
+  <option value="India">India</option>
+  <option value="Indonesia">Indonesia</option>
+  <option value="Iran">Iran</option>
+  <option value="Iraq">Iraq</option>
+  <option value="Ireland">Ireland</option>
+  <option value="Israel">Israel</option>
+  <option value="Italy">Italy</option>
+  <option value="Jamaica">Jamaica</option>
+  <option value="Japan">Japan</option>
+  <option value="Jordan">Jordan</option>
+  <option value="Kazakhstan">Kazakhstan</option>
+  <option value="Kenya">Kenya</option>
+  <option value="Kiribati">Kiribati</option>
+  <option value="Korea, North">Korea, North</option>
+  <option value="Korea, South">Korea, South</option>
+  <option value="Kuwait">Kuwait</option>
+  <option value="Kyrgyzstan">Kyrgyzstan</option>
+  <option value="Laos">Laos</option>
+  <option value="Latvia">Latvia</option>
+  <option value="Lebanon">Lebanon</option>
+  <option value="Lesotho">Lesotho</option>
+  <option value="Liberia">Liberia</option>
+  <option value="Libya">Libya</option>
+  <option value="Liechtenstein">Liechtenstein</option>
+  <option value="Lithuania">Lithuania</option>
+  <option value="Luxembourg">Luxembourg</option>
+  <option value="Madagascar">Madagascar</option>
+  <option value="Malawi">Malawi</option>
+  <option value="Malaysia">Malaysia</option>
+  <option value="Maldives">Maldives</option>
+  <option value="Mali">Mali</option>
+  <option value="Malta">Malta</option>
+  <option value="Marshall Islands">Marshall Islands</option>
+  <option value="Mauritania">Mauritania</option>
+  <option value="Mauritius">Mauritius</option>
+  <option value="Mexico">Mexico</option>
+  <option value="Micronesia">Micronesia</option>
+  <option value="Moldova">Moldova</option>
+  <option value="Monaco">Monaco</option>
+  <option value="Mongolia">Mongolia</option>
+  <option value="Montenegro">Montenegro</option>
+  <option value="Morocco">Morocco</option>
+  <option value="Mozambique">Mozambique</option>
+  <option value="Myanmar">Myanmar</option>
+  <option value="Namibia">Namibia</option>
+  <option value="Nauru">Nauru</option>
+  <option value="Nepal">Nepal</option>
+  <option value="Netherlands">Netherlands</option>
+  <option value="New Zealand">New Zealand</option>
+  <option value="Nicaragua">Nicaragua</option>
+  <option value="Niger">Niger</option>
+  <option value="Nigeria">Nigeria</option>
+  <option value="North Macedonia">North Macedonia</option>
+  <option value="Norway">Norway</option>
+  <option value="Oman">Oman</option>
+  <option value="Pakistan">Pakistan</option>
+  <option value="Palau">Palau</option>
+  <option value="Palestine">Palestine</option>
+  <option value="Panama">Panama</option>
+  <option value="Papua New Guinea">Papua New Guinea</option>
+  <option value="Paraguay">Paraguay</option>
+  <option value="Peru">Peru</option>
+  <option value="Philippines">Philippines</option>
+  <option value="Poland">Poland</option>
+  <option value="Portugal">Portugal</option>
+  <option value="Qatar">Qatar</option>
+  <option value="Romania">Romania</option>
+  <option value="Russia">Russia</option>
+  <option value="Rwanda">Rwanda</option>
+  <option value="Saint Kitts and Nevis">Saint Kitts and Nevis</option>
+  <option value="Saint Lucia">Saint Lucia</option>
+  <option value="Saint Vincent and the Grenadines">Saint Vincent and the Grenadines</option>
+  <option value="Samoa">Samoa</option>
+  <option value="San Marino">San Marino</option>
+  <option value="Sao Tome and Principe">Sao Tome and Principe</option>
+  <option value="Saudi Arabia">Saudi Arabia</option>
+  <option value="Senegal">Senegal</option>
+  <option value="Serbia">Serbia</option>
+  <option value="Seychelles">Seychelles</option>
+  <option value="Sierra Leone">Sierra Leone</option>
+  <option value="Singapore">Singapore</option>
+  <option value="Slovakia">Slovakia</option>
+  <option value="Slovenia">Slovenia</option>
+  <option value="Solomon Islands">Solomon Islands</option>
+  <option value="Somalia">Somalia</option>
+  <option value="South Africa">South Africa</option>
+  <option value="South Sudan">South Sudan</option>
+  <option value="Spain">Spain</option>
+  <option value="Sri Lanka">Sri Lanka</option>
+  <option value="Sudan">Sudan</option>
+  <option value="Suriname">Suriname</option>
+  <option value="Sweden">Sweden</option>
+  <option value="Switzerland">Switzerland</option>
+  <option value="Syria">Syria</option>
+  <option value="Taiwan">Taiwan</option>
+  <option value="Tajikistan">Tajikistan</option>
+  <option value="Tanzania">Tanzania</option>
+  <option value="Thailand">Thailand</option>
+  <option value="Timor-Leste">Timor-Leste</option>
+  <option value="Togo">Togo</option>
+  <option value="Tonga">Tonga</option>
+  <option value="Trinidad and Tobago">Trinidad and Tobago</option>
+  <option value="Tunisia">Tunisia</option>
+  <option value="Turkey">Turkey</option>
+  <option value="Turkmenistan">Turkmenistan</option>
+  <option value="Tuvalu">Tuvalu</option>
+  <option value="Uganda">Uganda</option>
+  <option value="Ukraine">Ukraine</option>
+  <option value="United Arab Emirates">United Arab Emirates</option>
+  <option value="United Kingdom">United Kingdom</option>
+  <option value="United States">United States</option>
+  <option value="Uruguay">Uruguay</option>
+  <option value="Uzbekistan">Uzbekistan</option>
+  <option value="Vanuatu">Vanuatu</option>
+  <option value="Vatican City">Vatican City</option>
+  <option value="Venezuela">Venezuela</option>
+  <option value="Vietnam">Vietnam</option>
+  <option value="Yemen">Yemen</option>
+  <option value="Zambia">Zambia</option>
+  <option value="Zimbabwe">Zimbabwe</option>
+</select>
+      <button type="submit">Create Your Account</button>
+    </form>
+    <p class="note">
+      Your payment is securely processed with 256-bit encryption. Cancel anytime. No hidden fees.
+    </p>
+  </div>
+
+  <div class="plan-box" id="selectedPlanBox">
+    <h3 id="planTitle">Selected Plan</h3>
+    <ul id="planDetails"></ul>
+    <button id="confirmPlanBtn">Confirm Plan</button>
+  </div>
+
+  <!-- Centered buttons -->
+  <div class="bottom-buttons">
+    <button>Payment</button>
+  </div>
+</section>
+
+
+  
+
+  <script>
+    document.getElementById("subscriptionForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      alert("✅ Your account has been successfully created!");
+    });
+
+    document.getElementById("startFreeBtn").addEventListener("click", () => {
+      alert("🎉 You selected the Basic (Free) Plan!");
+    });
+  </script>
+  <script>
+  // Read the selected plan from the URL
+  const params = new URLSearchParams(window.location.search);
+  const planName = params.get("plan") || "Basic Plan";
+  const planPrice = params.get("price") || "$0";
+
+  const planTitle = document.getElementById("planTitle");
+  const planDetails = document.getElementById("planDetails");
+  const confirmBtn = document.getElementById("confirmPlanBtn");
+
+  // Plan details data (for auto display)
+  const planData = {
+    "Basic Plan": [
+      "Unlimited access to daily news articles (free-to-read section)",
+      "First 4 issues of our magazine (digital)",
+      "Weekly curated newsletters"
+    ],
+    "Essential Plan": [
+      "Unlimited access to all magazine issues",
+      "Unlimited weekly newsletters and special briefings",
+      "Full article search & archives",
+      "Cancel anytime (monthly subscription model)"
+    ],
+    "Advanced Plan": [
+      "Exclusive access to CEO profiles (insights into leadership)",
+      "Exclusive access to company profiles (sector deep dives)",
+      "Access to premium “insight” reports or dossier downloads",
+      "4-month bundled subscription (cost advantage vs monthly)"
+    ],
+    "Premium Plan": [
+      "Full 12-month uninterrupted access",
+      "Best value per month among all plans",
+      "Priority support & bonus perks (e.g. early access to new features)"
+    ]
+  };
+
+  // Update page dynamically
+  planTitle.textContent = `${planName} (${planPrice})`;
+  planDetails.innerHTML = planData[planName]
+    ? planData[planName].map(item => `<li>${item}</li>`).join("")
+    : "<li>Plan details not available</li>";
+
+  confirmBtn.textContent = planName === "Basic Plan" ? "Start Free" : `Subscribe to ${planName}`;
+</script>
+<script>
+if (window.innerWidth >= 900) {
+  const desktopLinks = document.querySelectorAll(".desktop-link");
+  const hamburgerMenu = document.getElementById("hamburgerMenu");
+  const tabs = document.querySelectorAll(".tab-btn");
+  const contents = document.querySelectorAll(".menu-content");
+
+  function removeActive() {
+    contents.forEach(c => c.classList.remove("active"));
+    tabs.forEach(t => t.classList.remove("active"));
+  }
+
+  desktopLinks.forEach(link => {
+    link.addEventListener("mouseenter", () => {
+      const target = link.dataset.target; // news / about / magazine
+      hamburgerMenu.style.display = "block";
+      removeActive();
+
+      // Show proper content
+      const content = document.getElementById(target);
+      if(content) content.classList.add("active");
+
+      // Highlight corresponding tab
+      tabs.forEach(tab => {
+        if(tab.dataset.target === target) tab.classList.add("active");
+      });
+    });
+  });
+
+  // Hide menu on mouse leave
+  hamburgerMenu.addEventListener("mouseleave", () => {
+    hamburgerMenu.style.display = "none";
+    removeActive();
+  });
+}
+</script>
+<script>
+
+function toggleMenu() {
+  const header = document.querySelector(".main-header");
+  if (header) header.classList.toggle("mobile-active");
+}
+
+
+function toggleMenu2() {
+  const menu = document.getElementById("hamburgerMenu");
+  if (!menu) return;
+
+  // Toggle a consistent class instead of inline display
+  menu.classList.toggle("show");
+}
+
+document.addEventListener("click", function (event) {
+  const menu = document.getElementById("hamburgerMenu");
+  const hamburger = document.querySelector(".hamburger2");
+
+  if (!menu || !hamburger) return;
+
+  // Close if clicked outside
+  if (!menu.contains(event.target) && !hamburger.contains(event.target)) {
+    menu.classList.remove("show");
+  }
+});
+
+
+
+// Dropdown toggle for mobile
+function toggleDropdown(e) {
+  const isMobile = window.matchMedia('(max-width: 899px)').matches;
+
+  if (!isMobile) {
+    if (e) e.preventDefault();
+    return;
+  }
+
+  const dropdown = document.getElementById("dropdownMenu");
+  const header = document.getElementById("newsToggle");
+  if (dropdown) dropdown.classList.toggle("show");
+  if (header) header.classList.toggle("rotate");
+}
+
+// Tabs logic
+const tabs = document.querySelectorAll(".tab-btn");
+const contents = document.querySelectorAll(".menu-content");
+
+tabs.forEach(tab => {
+  tab.addEventListener("click", () => {
+    tabs.forEach(t => t.classList.remove("active"));
+    contents.forEach(c => c.classList.remove("active"));
+    tab.classList.add("active");
+    document.getElementById(tab.dataset.target).classList.add("active");
+  });
+});
+
+// Mobile dropdown toggle
+function toggleDropdownMobile(id) {
+  const dropdown = document.getElementById(id);
+  if (dropdown) {
+    dropdown.classList.toggle("show");
+  }
+}
+
+// Desktop dropdown hover
+function showDesktopDropdown(id) {
+  if (window.innerWidth >= 900) {
+    const dropdown = document.getElementById(id);
+    if (dropdown) {
+      dropdown.classList.add("show");
+    }
+  }
+}
+
+function hideDesktopDropdown(id) {
+  if (window.innerWidth >= 900) {
+    const dropdown = document.getElementById(id);
+    if (dropdown) {
+      dropdown.classList.remove("show");
+    }
+  }
+}
+
+
+// Show popup only once in lifetime (until localStorage is cleared)
+document.addEventListener("DOMContentLoaded", function () {
+  const popup = document.getElementById("popup2");
+
+  if (!popup) return;
+
+  // Sirf tab dikhana jab user ne pehli baar site open ki hai
+  if (!localStorage.getItem("subscribedPopupShown")) {
+    setTimeout(() => {
+      popup.style.display = "flex"; // show popup
+      localStorage.setItem("subscribedPopupShown", "true"); // flag save
+    }, 3000); // delay (3 sec)
+  } else {
+    popup.style.display = "none"; // dusri baar kabhi show na ho
+  }
+});
+
+function closePopup() {
+  const popup = document.getElementById("popup2");
+  if (popup) popup.style.display = "none";
+}
+
+function subscribe() {
+  const email = document.getElementById("email").value;
+  if (email.trim() !== "") {
+    alert("Thanks for subscribing: " + email);
+    closePopup();
+  } else {
+    alert("Please enter a valid email.");
+  }
+}
+
+</script>
+<script src="./script.js"></script>
+  <script src="./js/header-dropdown.js"></script>
+  <script src="./js/subscriber.js"> </script>
+  <script src="./js/latestNews.js"></script>
+  <script src="./js/news.js"></script>
+  <script src="./js/popularNews.js"></script>
+  <script src="./js/copperNews.js"></script>
+  <script src="./js/preciousMetal.js"></script>
+  <script src="./js/worldNews.js"></script>
+  <script src="./js/coporateNews.js"></script>
+  <script src="./js/advertisment.js"></script>
+  <script src="./js/annoucements.js"></script>
+  <script src="./js/whatsOn.js"></script>
+  <script src="./js/Home-Advertisments.js"></script>
+  <script src="./js/sponsoredPost.js"></script>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      loadLatestNews();
+      loadPopularNews();
+      loadCopperNews();
+      loadPreciousMetalNews();
+      loadWorldNews();
+      loadCorporateNews();
+      loadAdvertisements();
+      loadAnnouncements();
+      loadWhatsOn();
+    });
+  </script>
+
+ <script src="./js/news.js"></script>
+
+<!-- ======================================== -->
+<!-- MOBILE NAVIGATION: TAB BAR & SIDEBAR    -->
+<!-- ======================================== -->
+
+<!-- Mobile Sidebar for News Categories -->
+<!-- <div class="mobile-sidebar" id="mobileSidebar">
+  <div class="sidebar-header">
+    <h3>News Categories</h3>
+    <button class="sidebar-close" onclick="closeSidebar()">
+      <i class="fas fa-times"></i>
+    </button>
+  </div>
+  <div class="sidebar-content" id="sidebarNewsCategories">
+    <a href="./page/latest-news" class="sidebar-item">
+      <i class="fas fa-newspaper"></i>
+      <span>Latest News</span>
+    </a>
+    <a href="./page/gold-news" class="sidebar-item">
+      <i class="fas fa-coins"></i>
+      <span>Gold News</span>
+    </a>
+    <a href="./page/silver-news" class="sidebar-item">
+      <i class="fas fa-circle"></i>
+      <span>Silver News</span>
+    </a>
+    <a href="./page/copper-news" class="sidebar-item">
+      <i class="fas fa-industry"></i>
+      <span>Copper News</span>
+    </a>
+    <a href="./page/precious-metals" class="sidebar-item">
+      <i class="fas fa-gem"></i>
+      <span>Precious Metals</span>
+    </a>
+    <a href="./page/corporate-news" class="sidebar-item">
+      <i class="fas fa-building"></i>
+      <span>Corporate News</span>
+    </a>
+    <a href="./page/world-news" class="sidebar-item">
+      <i class="fas fa-globe"></i>
+      <span>World News</span>
+    </a>
+    <a href="./page/leadership-thoughts" class="sidebar-item">
+      <i class="fas fa-user-tie"></i>
+      <span>Leadership Thoughts</span>
+    </a>
+    <a href="./page/research-reports" class="sidebar-item">
+      <i class="fas fa-file-alt"></i>
+      <span>Research Reports</span>
+    </a>
+    <a href="./page/announcement" class="sidebar-item">
+      <i class="fas fa-bullhorn"></i>
+      <span>Announcements</span>
+    </a>
+    <a href="./page/evening-chatter" class="sidebar-item">
+      <i class="fas fa-comments"></i>
+      <span>Evening Chatter</span>
+    </a>
+    <a href="./page/popular-this-week" class="sidebar-item">
+      <i class="fas fa-fire"></i>
+      <span>Popular This Week</span>
+    </a>
+    <a href="./page/projects" class="sidebar-item">
+      <i class="fas fa-project-diagram"></i>
+      <span>Projects</span>
+    </a>
+    <a href="./page/sponsored-post" class="sidebar-item">
+      <i class="fas fa-ad"></i>
+      <span>Sponsored Post</span>
+    </a>
+    <a href="./page/whats-on" class="sidebar-item">
+      <i class="fas fa-calendar-alt"></i>
+      <span>What's On</span>
+    </a>
+  </div>
+</div> -->
+
+<!-- Sidebar Overlay -->
+<div class="sidebar-overlay" id="sidebarOverlay" onclick="closeSidebar()"></div>
+
+<!-- Mobile Bottom Tab Bar -->
+<!-- <nav class="mobile-tab-bar">
+  <a href="./index.html" class="tab-item">
+    <i class="fas fa-home"></i>
+    <span>Home</span>
+  </a>
+  <a href="#" class="tab-item" onclick="openSidebar(); return false;">
+    <i class="fas fa-newspaper"></i>
+    <span>News</span>
+  </a>
+  <a href="./magazine" class="tab-item">
+    <i class="fas fa-book"></i>
+    <span>Magazine</span>
+  </a>
+  <a href="./service.html" class="tab-item">
+    <i class="fas fa-briefcase"></i>
+    <span>Services</span>
+  </a>
+  <a href="#" class="tab-item" onclick="toggleMenu(); return false;">
+    <i class="fas fa-bars"></i>
+    <span>More</span>
+  </a>
+</nav> -->
+
+<!-- Mobile Navigation Script -->
+<script src="./js/mobile-navigation.js"></script>
+
+
+</body>
+</html>
